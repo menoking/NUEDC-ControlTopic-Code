@@ -1,0 +1,17 @@
+{
+  "name": "NUEDC-ControlTopic-Code",
+  "version": "1.0.0",
+  "description": "The Code of National Undergraduate Electronics Design Contest(TI Cup) form 2021 to 2025.",
+  "author": "Meno",
+  "license": "MIT",
+  "homepage": "https://github.com/menoking/NUEDC-ControlTopic-Code",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/menoking/NUEDC-ControlTopic-Code.git"
+  },
+  "bugs": {
+    "url": "https://github.com/menoking/NUEDC-ControlTopic-Code/issues"
+  },
+  "engines": {
+  }
+}
